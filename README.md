@@ -89,5 +89,5 @@ Benchmarked signal detection pipelines for next-generation gravitational wave de
 
 ## Looking For
 
-I am looking for roles in ML Engineering, AI Research, or Data Science. I am particularly interested in teams working on LLMs, agentic AI, or applied ML research.
-Contact: praveenkumarpkrtk@gmail.com
+I run Ringdown Labs, a small consultancy for data science, statistical modelling and ML validation. I help teams get reliable answers from noisy data: Bayesian modelling, signal detection, and honest model evaluation.
+Contact: praveen.kumar@ringdownlabs.com
