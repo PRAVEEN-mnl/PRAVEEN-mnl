@@ -1,6 +1,6 @@
 # Praveen Kumar
 
-PhD Astrophysicist | Data Scientist | Bayesian Modelling and Validation
+PhD Astrophysicist | Data Scientist | Bayesian Modelling and Validation <br>
 Zaragoza, Spain | praveen.kumar@ringdownlabs.com | [LinkedIn](YOUR-LINKEDIN-URL)
 
 ---
