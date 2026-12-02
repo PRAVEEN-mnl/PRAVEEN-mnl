@@ -1,20 +1,18 @@
 # Praveen Kumar
 
 PhD Astrophysicist | Data Scientist | Bayesian Modelling and Validation
-Founder of [Ringdown Labs](https://ringdownlabs.com) · Zaragoza, Spain
-praveen.kumar@ringdownlabs.com | [LinkedIn](YOUR-LINKEDIN-URL)
+Zaragoza, Spain | praveen.kumar@ringdownlabs.com | [LinkedIn](YOUR-LINKEDIN-URL)
 
 ---
 
 ## About
-
 
 I help teams get reliable answers from noisy data. My background is gravitational-wave
 astrophysics: as a member of the LIGO-Virgo-KAGRA collaboration, I built a Bayesian ranking
 statistic that now runs in production to detect gravitational-wave signals. I then worked as an
 ML engineer at Multiverse Computing.
 
-Through Ringdown Labs, I work with clients on:
+I work with clients on:
 - **Statistical modelling:** Bayesian methods, mixed models, uncertainty quantification
 - **Signal and anomaly detection:** time series, sensor and biosignal data
 - **Model validation:** honest evaluation, backtesting, leakage checks, calibration
