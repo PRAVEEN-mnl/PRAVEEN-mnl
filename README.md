@@ -1,15 +1,24 @@
 # Praveen Kumar
 
-AI Research Engineer | Machine Learning | Data Science  
-Zaragoza, Spain | praveenkumarpkrtk@gmail.com | [LinkedIn](https://www.linkedin.com/in/praveen-pkrtk/)
+PhD Astrophysicist | Data Scientist | Bayesian Modelling and Validation
+Founder of [Ringdown Labs](https://ringdownlabs.com) · Zaragoza, Spain
+praveen.kumar@ringdownlabs.com | [LinkedIn](YOUR-LINKEDIN-URL)
 
 ---
 
 ## About
 
-I am an AI research engineer with a PhD in Gravitational Wave Astrophysics and industry experience in applied machine learning. I design and build end-to-end ML pipelines, debug complex model behaviour, and work on research problems that have real-world impact.
 
-I have a long-term residency card in Spain (Carta de Larga Duración) and do not need visa sponsorship to work in Spain. Available immediately.
+I help teams get reliable answers from noisy data. My background is gravitational-wave
+astrophysics: as a member of the LIGO-Virgo-KAGRA collaboration, I built a Bayesian ranking
+statistic that now runs in production to detect gravitational-wave signals. I then worked as an
+ML engineer at Multiverse Computing.
+
+Through Ringdown Labs, I work with clients on:
+- **Statistical modelling:** Bayesian methods, mixed models, uncertainty quantification
+- **Signal and anomaly detection:** time series, sensor and biosignal data
+- **Model validation:** honest evaluation, backtesting, leakage checks, calibration
+- **Research support:** methodology design and review for data-heavy projects
 
 ---
 
@@ -39,6 +48,15 @@ What this work involved:
 - Rejection sampling to handle large template banks efficiently
 - HDF5 data pipelines processing terabyte-scale detector data
 - Clean, modular Python code integrated into a major open-source package
+
+---
+
+## Projects
+
+### [Signal or Noise?](https://github.com/PRAVEEN-mnl/signal-or-noise)
+A statistically rigorous backtest of a crypto funding-rate strategy: walk-forward testing,
+block bootstrap, deflated Sharpe ratio and a Bayesian estimate, with all decisions fixed before
+seeing results. **Verdict: no edge after costs**, reported honestly.
 
 ---
 
