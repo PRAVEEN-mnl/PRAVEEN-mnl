@@ -93,13 +93,13 @@ Listed as a collaboration author on LVK publications during PhD (2020 to 2025). 
 
 ## Experience
 
-**ML Engineer, Multiverse Computing, Spain** (Jan - Jun 2026) < br / >
+**ML Engineer, Multiverse Computing, Spain** (Jan - Jun 2026) <br>
 Built and evaluated quantum-inspired AI models using PyTorch and tensor network methods (TorchTT). Implemented a TN-preconditioner to fix numerical instability at large scales. Extended models from homogeneous to heterogeneous configurations for industrial simulations.
 
-**PhD Researcher, University of Santiago de Compostela, Spain** (2020 to 2025) < br / >
+**PhD Researcher, University of Santiago de Compostela, Spain** (2020 to 2025) <br>
 Built a KDE-based ranking statistic for the PyCBC search on terabytes of detector data: over 10% more sensitive volume and 8 additional candidate events in O3 data. Published in Physical Review D, adopted in the LIGO-Virgo-KAGRA O4 production analysis.
 
-**Visiting Researcher, Utrecht University, Netherlands** (Feb - Apr 2024) < br / >
+**Visiting Researcher, Utrecht University, Netherlands** (Feb - Apr 2024) <br>
 Tested a new "null stream" background estimate for gravitational-wave searches on 31 days of simulated Einstein Telescope data with PyCBC; it improved search sensitivity in all tested cases.
 
 ---
